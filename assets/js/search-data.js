@@ -58,7 +58,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/collections/";
               },
-            },{id: "post-yosemite-2026",
+            },{id: "post-forbidden-peak-and-city-of-rocks-2026",
+      
+        title: "Forbidden Peak and City of Rocks 2026",
+      
+      description: "10 days of climbing in WA and ID",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/climbing/2026/05/23/forbidden.html";
+        
+      },
+    },{id: "post-yosemite-2026",
       
         title: "Yosemite 2026",
       
