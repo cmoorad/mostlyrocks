@@ -2,7 +2,7 @@
 layout: post
 title: Indian Creek 2025
 date: 2025-11-02 01:59:00
-description: 1 week in Indian Creek, UT
+description: 1 week of climbing in Indian Creek, UT
 thumbnail: https://images.mostlyrocks.com/2025/indian-creek/thumbs/1200/34.jpeg
 thumbnail_position: center
 categories: climbing

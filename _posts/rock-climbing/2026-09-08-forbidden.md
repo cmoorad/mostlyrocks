@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Forbidden Peak and City of Rocks 2026
-date: 2026-05-23 01:59:00
+date: 2026-09-08 01:59:00
 description: 10 days of climbing in WA and ID
 thumbnail: https://images.mostlyrocks.com/2026/forbidden/thumbs/1200/26.jpeg
 thumbnail_position: center
