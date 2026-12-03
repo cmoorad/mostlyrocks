@@ -58,7 +58,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/collections/";
               },
-            },{id: "post-forbidden-peak-and-city-of-rocks-2026",
+            },{id: "post-kalymnos-2026",
+      
+        title: "Kalymnos 2026",
+      
+      description: "4 days of climbing in Greece",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/climbing/2026/11/20/kalymnos.html";
+        
+      },
+    },{id: "post-forbidden-peak-and-city-of-rocks-2026",
       
         title: "Forbidden Peak and City of Rocks 2026",
       
@@ -66,7 +77,7 @@ ninja.data = [{
       section: "Posts",
       handler: () => {
         
-          window.location.href = "/climbing/2026/05/23/forbidden.html";
+          window.location.href = "/climbing/2026/09/08/forbidden.html";
         
       },
     },{id: "post-yosemite-2026",
@@ -128,7 +139,7 @@ ninja.data = [{
       
         title: "Indian Creek 2025",
       
-      description: "1 week in Indian Creek, UT",
+      description: "1 week of climbing in Indian Creek, UT",
       section: "Posts",
       handler: () => {
         
@@ -454,9 +465,9 @@ ninja.data = [{
           window.location.href = "/climbing/2023/11/12/indian-creek.html";
         
       },
-    },{id: "post-wind-river-range-2023",
+    },{id: "post-the-winds-2023",
       
-        title: "Wind River Range 2023",
+        title: "The Winds 2023",
       
       description: "10 days of climbing in the Winds, WY",
       section: "Posts",
@@ -663,9 +674,9 @@ ninja.data = [{
           window.location.href = "/backrafting/2022/09/18/ice.html";
         
       },
-    },{id: "post-wind-river-range-2022",
+    },{id: "post-the-winds-2022",
       
-        title: "Wind River Range 2022",
+        title: "The Winds 2022",
       
       description: "3 days of climbing in the Winds, WY",
       section: "Posts",
