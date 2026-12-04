@@ -708,7 +708,8 @@ footer.sticky-bottom {
     }
 
     li a .col-sm-3 {
-      width: 100%;
+      flex-basis: auto !important;
+      width: 100% !important;
       margin-bottom: 1rem;
       padding-left: 1rem !important;
       padding-right: 1rem !important;
