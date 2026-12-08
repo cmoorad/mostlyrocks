@@ -69,6 +69,17 @@ ninja.data = [{
           window.location.href = "/climbing/2026/11/20/kalymnos.html";
         
       },
+    },{id: "post-gardening-2026",
+      
+        title: "Gardening 2026",
+      
+      description: "A year of hands-off tomatoes",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/gardening/2026/11/01/gardening-2026.html";
+        
+      },
     },{id: "post-forbidden-peak-and-city-of-rocks-2026",
       
         title: "Forbidden Peak and City of Rocks 2026",
@@ -146,6 +157,17 @@ ninja.data = [{
           window.location.href = "/climbing/2025/11/02/indian-creek.html";
         
       },
+    },{id: "post-gardening-2025",
+      
+        title: "Gardening 2025",
+      
+      description: "A year of honing the razor",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/gardening/2025/11/01/gardening-2025.html";
+        
+      },
     },{id: "post-sardinia-amp-chamonix-2025",
       
         title: "Sardinia &amp; Chamonix 2025",
@@ -210,17 +232,6 @@ ninja.data = [{
       handler: () => {
         
           window.location.href = "/climbing/2025/03/29/red-rocks-and-bishop-2025.html";
-        
-      },
-    },{id: "post-gardening-2025",
-      
-        title: "Gardening 2025",
-      
-      description: "A year of honing the razor",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/gardening/2025/01/01/gardening-2025.html";
         
       },
     },{id: "post-snow-days",
@@ -298,6 +309,17 @@ ninja.data = [{
       handler: () => {
         
           window.location.href = "/sample-posts/2024/12/04/photo-gallery.html";
+        
+      },
+    },{id: "post-gardening-2024",
+      
+        title: "Gardening 2024",
+      
+      description: "An easy year full of tomatoes",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/gardening/2024/11/01/gardening-2024.html";
         
       },
     },{id: "post-the-incredible-hulk-2024",
@@ -410,17 +432,6 @@ ninja.data = [{
           window.location.href = "/recipes/2024/01/06/milk-bread.html";
         
       },
-    },{id: "post-gardening-2024",
-      
-        title: "Gardening 2024",
-      
-      description: "An easy year full of tomatoes",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/gardening/2024/01/01/gardening-2024.html";
-        
-      },
     },{id: "post-leavenworth-2024",
       
         title: "Leavenworth 2024",
@@ -463,6 +474,28 @@ ninja.data = [{
       handler: () => {
         
           window.location.href = "/climbing/2023/11/12/indian-creek.html";
+        
+      },
+    },{id: "post-gardening-2023",
+      
+        title: "Gardening 2023",
+      
+      description: "A year of hands-off trail-and-error",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/gardening/2023/11/01/gardening-2023.html";
+        
+      },
+    },{id: "post-gardening-2022",
+      
+        title: "Gardening 2022",
+      
+      description: "A year of learning",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/gardening/2023/11/01/gardening-2022.html";
         
       },
     },{id: "post-the-winds-2023",
@@ -606,28 +639,6 @@ ninja.data = [{
       handler: () => {
         
           window.location.href = "/recipes/2023/03/03/wheat-bread.html";
-        
-      },
-    },{id: "post-gardening-2023",
-      
-        title: "Gardening 2023",
-      
-      description: "A year of hands-off trail-and-error",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/gardening/2023/01/01/gardening-2023.html";
-        
-      },
-    },{id: "post-gardening-2022",
-      
-        title: "Gardening 2022",
-      
-      description: "A year of learning",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/gardening/2023/01/01/gardening-2022.html";
         
       },
     },{id: "post-leavenworth-2023",
