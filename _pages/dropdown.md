@@ -19,4 +19,7 @@ children:
   - title: divider
   - title: Collections
     permalink: /collections/
+  - title: divider
+  - title: Contact
+    permalink: /contact/
 ---
