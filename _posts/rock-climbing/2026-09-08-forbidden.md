@@ -14,7 +14,7 @@ images:
 
 If you know anything about these two places your first thought was probably "uh...those are not close!" And you would be correct! Basically Jack and I had planned to do a climbing trip to the Winds, but in the weeks leading up to the trip decided to stay a bit more local / chill. We didn't really succeed in the "local" part, but we definitely had a great time!
 
-We had originally pivoted to Squamish, but once the weather forecast rolled around we realized that was not giong to happen! I made the spreadsheet (below) of weather and locales to help guide us, and we were able to thread the needle on a Forbidden Summit between storms before heading to blissful condies in the City of Rocks!
+We had originally pivoted to Squamish, but once the weather forecast rolled around we realized that was not giong to happen. And now if you're thinking "how many pivots can you make before you don't even have a real plan?" then you are, again, correct! I made the spreadsheet (below) of weather and locales to help guide us, and we were able to thread the needle on a Forbidden Summit between storms before heading to blissful condies in the City of Rocks!
 
 Overall we had a great trip and learned, once again, how to roll with the punches!
 
@@ -103,7 +103,7 @@ Overall we had a great trip and learned, once again, how to roll with the punche
             <img width="290" src="https://images.mostlyrocks.com/2026/forbidden/17.jpeg" />
         </a>
     </div>
-    Making our way to the base. Some parties rushed to be right in front of us. Let's see how fast they climb...
+    Making our way to the base. Some parties sprinted to get <i>right</i> in front of us. Let's see how fast they climb...
     <br><br>
     <div class="image-row">
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/18.jpeg">
@@ -116,13 +116,13 @@ Overall we had a great trip and learned, once again, how to roll with the punche
             <img width="290" src="https://images.mostlyrocks.com/2026/forbidden/20.jpeg" />
         </a>
     </div>
-    Blitzed by the other parties as soon as the climbing started. They were all pitching it out and new to climbing. Very nice people though!
+    We blitzed by the other parties as soon as the climbing started. They were all pitching it out and new to climbing. No wonder they were in a hurry on the hike!
     <br><br>
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/21.jpeg">
             <img width="800" src="https://images.mostlyrocks.com/2026/forbidden/21.jpeg" />
         </a>
     <br>
-    Jack on the ridge!
+    Jack on the ridge. Look closely.
     <br><br>
     <div class="image-row">
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/22.jpeg">
@@ -146,7 +146,7 @@ Overall we had a great trip and learned, once again, how to roll with the punche
         <img width="600" src="https://images.mostlyrocks.com/2026/forbidden/26.jpeg" />
     </a>
     <br>
-    Awesome summit!
+    Summit.
     <br><br>
     <div class="image-row">
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/27.jpeg">
@@ -185,7 +185,7 @@ Overall we had a great trip and learned, once again, how to roll with the punche
     <br>
     <h2><b>The City of Rocks</b></h2>
     <br>
-    10 hours later and we were in the City of Rocks! My second time there; my first with a climbing partner! I love this place. The camping is so great and the climbs are unique and varied. And it's a ghost town mid-week! My favorite climb there this trip was Honeymoon in Almo — a worthy classic! Index-y in style. Soft too!
+    10 hours later and we were in the City of Rocks! Ok, yes, there was a 24 hour delay where we repacked the car and dried out our gear. This was my second time in the City and my first with a climbing partner! The camping is so great and the climbs are unique and varied. And the best part is...it's a ghost town mid-week! My favorite climb there this trip was Honeymoon in Almo — a worthy classic! Index-y in style, but soft instead of bagged!
     <br><br>
     <div class="image-row">
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/34.jpeg">
@@ -215,7 +215,7 @@ Overall we had a great trip and learned, once again, how to roll with the punche
         <img width="400" src="https://images.mostlyrocks.com/2026/forbidden/40.jpeg" />
     </a>
     <br>
-    The uber-classic Tribal Boundaries. I thought this was so cool! More of a bolted climb than a sport climb.
+    The uber-classic Tribal Boundaries. I thought this was so cool! More of a bolted climb than a sport climb if you know what I mean...
     <br><br>
     <div class="image-row">
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/41.jpeg">
@@ -237,7 +237,7 @@ Overall we had a great trip and learned, once again, how to roll with the punche
             <img width="565" src="https://images.mostlyrocks.com/2026/forbidden/46.jpeg" />
         </a>
     </div>
-    The corridor.
+    The Corridor.
     <br><br>
     <div class="image-row">
         <a class="spotlight" href="https://images.mostlyrocks.com/2026/forbidden/47.jpeg">
