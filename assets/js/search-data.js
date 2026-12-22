@@ -135,6 +135,17 @@ ninja.data = [{
           window.location.href = "/recipes/2026/01/30/orange-nut-scones.html";
         
       },
+    },{id: "post-index-2026",
+      
+        title: "Index 2026",
+      
+      description: "Climbing at Index, WA in 2026",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/climbing/2026/01/01/index-2026.html";
+        
+      },
     },{id: "post-gallery",
       
         title: "Gallery",
