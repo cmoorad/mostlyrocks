@@ -58,6 +58,13 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/collections/";
               },
+            },{id: "dropdown-contact",
+              title: "Contact",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/contact/";
+              },
             },{id: "post-kalymnos-2026",
       
         title: "Kalymnos 2026",
@@ -840,13 +847,6 @@ ninja.data = [{
         
       },
     },{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%63%6D%6F%6F%72%61%64@%67%6D%61%69%6C.%63%6F%6D", "_blank");
-        },
-      },{
         id: 'social-inspire',
         title: 'Inspire HEP',
         section: 'Socials',
