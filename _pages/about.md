@@ -88,7 +88,7 @@ Hi — I'm Chris. I live in Leavenworth, WA and I created this blog to share pic
 Some friends took me rock climbing for the first time in 2016 at Rumney, NH. I fell in love with climbing after moving back West and discovering crack climbing at Index, WA.
 
 ### Snowboarding
-I started splitboarding in 2018 and am fortunate to have ridden in some cool places despite a hip condition that makes skinning very difficult for me.
+I grew up surfing and picked up snowboarding at school in 2014. I started splitboarding in 2018 and am fortunate to have ridden in some cool places despite a hip condition that makes skinning a serious challenge.
 
 ### Website
-I am not a software engineer, but I've been able to build this website for free on GitHub. I used the [Al-Folio Jekyll template](https://github.com/alshedivat/al-folio) to get started, and I use S3 with Cloudfront to serve my images.
+I take all my photos on my iPhone but occasionally there are photos from friends on here as well, most notably [Jack Taylor](https://uncutropes.com/). I've was able to build this website for free on GitHub and have had some great help from friends along the way — shoutout to [Yuval Boss]([www.yuvalboss.com](https://www.yuvalboss.com/)) whose website inspired me to make something similar. Feel free to [reach out](/contact/) with any questions!
